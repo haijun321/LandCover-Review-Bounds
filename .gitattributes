@@ -1,0 +1,4 @@
+# Keep archived checksums stable on Windows, macOS and Linux.
+* -text
+*.npz binary
+*.gz binary

@@ -1,0 +1,6 @@
+Fixed policies, leave out one observed new error at a time
+Events 16 with priority probabilities 0, p3, 1: 4 3 9
+Priority inclusion at cutoff: 7310874/12726785
+Original gain in pp: -0.7776130407803804
+Influence range in pp: -2.976219922513146 3.6904467441535207
+Positive after omission: 4 of 16

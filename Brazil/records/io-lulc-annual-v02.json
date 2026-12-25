@@ -1,0 +1,47 @@
+{
+  "collection": "io-lulc-annual-v02",
+  "item": "23K-2020",
+  "url": "https://ai4edataeuwest.blob.core.windows.net/io-lulc/io-annual-lulc-v02/23K_20200101-20210101.tif",
+  "size": 310663700,
+  "crs": "EPSG:32723",
+  "x": 178910.0,
+  "y": 8231060.0,
+  "w": 64218,
+  "h": 88853,
+  "row0": 13106,
+  "col0": 2109,
+  "lo": 140314410,
+  "hi": 185134744,
+  "parts": [
+    [
+      0,
+      2097152,
+      "44b6bacca7b1f4758fab2a9f35a08678f465975d5c9e69f6693071068c4ab039"
+    ],
+    [
+      140314410,
+      150800170,
+      "18df08d7ad63fc91c68d651f750db882400c61d61784870759eaba9609a233d1"
+    ],
+    [
+      150800170,
+      161285930,
+      "cc8aca81ea59d7bb96db2bbfeb449b2e2f6b15cf9e5ed53dc4820b2d97e55a85"
+    ],
+    [
+      161285930,
+      171771690,
+      "642ade5aa4f41b63d9f4ae267720de3e3e281b3cef9f5801be4c187593b375db"
+    ],
+    [
+      171771690,
+      182257450,
+      "38d3d68dd358388d5b6dbabc0efcfbc3eb3f3ebc64b498f4cf695fa2c99a18eb"
+    ],
+    [
+      182257450,
+      185134744,
+      "cc93d6e3610d9740801cf13a4b261551e536a9af4e7591ccdc8fb5c86eff7804"
+    ]
+  ]
+}

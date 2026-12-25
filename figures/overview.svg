@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="344" viewBox="0 0 1000 344" role="img" aria-labelledby="title desc">
+<title id="title">Targeted review gains on labeled pixels and sharp bounds for the full evaluation area</title>
+<desc id="desc">In three controlled clustering experiments the observed gains are positive, but each map-wide bound extends below zero.</desc>
+<rect width="1000" height="344" fill="white"/>
+<text x="21" y="34" fill="#102f47" font-family="Arial, sans-serif" font-size="25" text-anchor="start" font-weight="700">A gain on labeled pixels can leave the map-wide result unresolved</text>
+<text x="22" y="64" fill="#425f71" font-family="Arial, sans-serif" font-size="18" text-anchor="start" font-weight="400">Priority minus uniform review at the 10% cap, in percentage points</text>
+<text x="22" y="101" fill="#425f71" font-family="Arial, sans-serif" font-size="16" text-anchor="start" font-weight="700">Clustering</text>
+<line x1="226" x2="264" y1="95" y2="95" stroke="#006e67" stroke-width="5"/>
+<text x="275" y="101" fill="#006e67" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="400">Sharp bounds</text>
+<circle cx="449" cy="95" r="8" fill="#a9470a" stroke="white" stroke-width="2"/>
+<text x="466" y="101" fill="#a9470a" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="400">Labeled pixels</text>
+<text x="773" y="101" fill="#425f71" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="700">Observed</text>
+<text x="903" y="101" fill="#425f71" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="700">Bounds</text>
+<line x1="196" x2="196" y1="115" y2="267" stroke="#dae3e9" stroke-width="1.0"/>
+<text x="196" y="289" fill="#425f71" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="400">-40</text>
+<line x1="316" x2="316" y1="115" y2="267" stroke="#dae3e9" stroke-width="1.0"/>
+<text x="316" y="289" fill="#425f71" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="400">-20</text>
+<line x1="436" x2="436" y1="115" y2="267" stroke="#425f71" stroke-width="1.8"/>
+<text x="436" y="289" fill="#425f71" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="400">0</text>
+<line x1="556" x2="556" y1="115" y2="267" stroke="#dae3e9" stroke-width="1.0"/>
+<text x="556" y="289" fill="#425f71" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="400">20</text>
+<line x1="676" x2="676" y1="115" y2="267" stroke="#dae3e9" stroke-width="1.0"/>
+<text x="676" y="289" fill="#425f71" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="400">40</text>
+<text x="22" y="145" fill="#102f47" font-family="Arial, sans-serif" font-size="19" text-anchor="start" font-weight="700">Houston 2013</text>
+<line x1="261.256" x2="678.938" y1="139" y2="139" stroke="#006e67" stroke-width="5"/>
+<line x1="261.256" x2="261.256" y1="129" y2="149" stroke="#006e67" stroke-width="3"/>
+<line x1="678.938" x2="678.938" y1="129" y2="149" stroke="#006e67" stroke-width="3"/>
+<circle cx="515.873" cy="139" r="8" fill="#a9470a" stroke="white" stroke-width="2"/>
+<text x="773" y="145" fill="#a9470a" font-family="Arial, sans-serif" font-size="19" text-anchor="middle" font-weight="700">+13.31</text>
+<text x="903" y="145" fill="#102f47" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" font-weight="400">[-29.12, 40.49]</text>
+<text x="22" y="198" fill="#102f47" font-family="Arial, sans-serif" font-size="19" text-anchor="start" font-weight="700">Houston 2018</text>
+<line x1="270.996" x2="571.06" y1="192" y2="192" stroke="#006e67" stroke-width="5"/>
+<line x1="270.996" x2="270.996" y1="182" y2="202" stroke="#006e67" stroke-width="3"/>
+<line x1="571.06" x2="571.06" y1="182" y2="202" stroke="#006e67" stroke-width="3"/>
+<circle cx="474.462" cy="192" r="8" fill="#a9470a" stroke="white" stroke-width="2"/>
+<text x="773" y="198" fill="#a9470a" font-family="Arial, sans-serif" font-size="19" text-anchor="middle" font-weight="700">+6.41</text>
+<text x="903" y="198" fill="#102f47" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" font-weight="400">[-27.50, 22.51]</text>
+<text x="22" y="251" fill="#102f47" font-family="Arial, sans-serif" font-size="19" text-anchor="start" font-weight="700">Augsburg</text>
+<line x1="345.76" x2="533.336" y1="245" y2="245" stroke="#006e67" stroke-width="5"/>
+<line x1="345.76" x2="345.76" y1="235" y2="255" stroke="#006e67" stroke-width="3"/>
+<line x1="533.336" x2="533.336" y1="235" y2="255" stroke="#006e67" stroke-width="3"/>
+<circle cx="448.389" cy="245" r="8" fill="#a9470a" stroke="white" stroke-width="2"/>
+<text x="773" y="251" fill="#a9470a" font-family="Arial, sans-serif" font-size="19" text-anchor="middle" font-weight="700">+2.06</text>
+<text x="903" y="251" fill="#102f47" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" font-weight="400">[-15.04, 16.22]</text>
+<line x1="22" x2="977" y1="305" y2="305" stroke="#d7e1e6" stroke-width="1"/>
+<text x="22" y="331" fill="#425f71" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="400">The endpoints describe feasible gains under missing labels. They are not confidence limits.</text>
+</svg>

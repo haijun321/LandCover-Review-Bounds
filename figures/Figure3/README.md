@@ -1,0 +1,5 @@
+# Figure 3. Verification designs
+
+Run `python make_audits.py` from this folder with Python 3.10+, Inkscape on the PATH and Lato Regular/Bold installed. The script writes an SVG with editable text and a PDF with embedded TrueType fonts, both 136 mm × 76.2 mm. Keep the original width in the article. All text is 8.2 pt or larger.
+
+The supplied CSVs are copies of the FMVDC verification records under audit/records in the code archive. H13J is pooled Houston 2013, H18 is Houston 2018, and A7 denotes Augsburg. Width denotes Zero, and Band denotes Endpoints. The script takes empiricalSD for exactly 1024 draws in design.csv, then averages the ten equally replicated additional-split width values per design and scene in resplit.csv. The bars use unrounded values, with separate zero-based scales by panel. Numeric labels use the precision of the matching tables. Assertions check all nine and fifteen labels respectively. No confidence intervals for the plotted means are implied. Neither panel uses the supervised maps or operational revisions.
